@@ -1,1 +1,2 @@
 # Youtube-Data-Analysis
+This project explores audience engagement on YouTube using a dataset of videos and their comments. It applies VADER-based sentiment analysis to comment text, visualizes overall sentiment distributions, frequent words and emojis, and examines how title features relate to video performance metrics such as views, likes, and dislikes. The goal is to better understand how viewers react emotionally to content and which factors are associated with higher engagement.
